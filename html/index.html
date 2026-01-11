@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QTE Minigame</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container" class="hidden">
+        <!-- 背景オーバーレイ -->
+        <div class="overlay"></div>
+        
+        <!-- メインゲームエリア -->
+        <div class="game-area">
+            <!-- 難易度表示 -->
+            <div class="difficulty-display">
+                <span id="difficulty-name">NORMAL</span>
+            </div>
+            
+            <!-- 進捗バー -->
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <div id="progress-text" class="progress-text">0 / 6</div>
+            </div>
+            
+            <!-- キー表示エリア -->
+            <div class="key-area">
+                <div id="timer-ring" class="timer-ring">
+                    <svg viewBox="0 0 200 200">
+                        <circle class="ring-bg" cx="100" cy="100" r="90"/>
+                        <circle id="ring-progress" class="ring-progress" cx="100" cy="100" r="90"/>
+                    </svg>
+                    <div id="key-display" class="key-display">E</div>
+                </div>
+            </div>
+            
+            <!-- 結果表示 -->
+            <div id="result-display" class="result-display hidden">
+                <div id="result-text" class="result-text">SUCCESS</div>
+            </div>
+            
+            <!-- ヒント -->
+            <div class="hint-text">
+                表示されたキーを素早く押せ！
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
